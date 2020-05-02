@@ -6,7 +6,7 @@ Opens the specified file. The returned object is a [ManagedLibraryExpression](ht
 
 Closes the specified CZI-document and releases the associated resources.
 
-## CZIGetInfo
+## CZIGetInfo[fileobj]
 
 Retrieve information about the CZI-document - how many subblocks, the extent in pixels, the number of dimensions (Z, T, C, ...). The return value is a JSON-formatted string.
 
@@ -17,3 +17,9 @@ Retrieve information about the CZI-document - how many subblocks, the extent in 
 Gets the bitmap of the subblock with the specified index. The return value is an Image-object.
 
 ![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIGetSubBlock_1.PNG)
+
+## CZIGetSubBlockData[fileobj, index, options]
+
+This method allows to read the various parts of a subblock - the bitmap, its coordinate and associated XML-information. The optional `options` arguments allows to choose which information to retrieve.
+
+![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIGetSubBlockData_1.PNG)
