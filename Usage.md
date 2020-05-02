@@ -20,7 +20,7 @@ Gets the bitmap of the subblock with the specified index. The return value is an
 
 ## CZIGetSubBlockData[fileobj, index, options]
 
-This method allows to read the various parts of a subblock - the bitmap, its coordinate and associated XML-information. The optional `options` arguments allows to choose which information to retrieve.
+This method allows to read the various parts of a subblock - the bitmap, its coordinate and associated XML-information. The optional `options` arguments allows to choose which information to retrieve; if `options` is not given, then all information is retrieved.
 
 ![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIGetSubBlockData_1.PNG)
 
@@ -29,3 +29,7 @@ This method allows to read the various parts of a subblock - the bitmap, its coo
 Retrieve the scaling - this gives the size of a pixel in X-, Y- and Z-direction in units of meters.
 
 ![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIGetScaling_1.PNG)
+
+## CZISingleChannelScaledComposite[fileobj,x,y,w,h,zoom,coord,backgroundColor]
+
+## CZIMultiChannelScaledComposite[fileobj,x,y,w,h,zoom,coord,displaySettings]
