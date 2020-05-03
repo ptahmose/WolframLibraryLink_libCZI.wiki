@@ -20,7 +20,7 @@ Gets the bitmap of the subblock with the specified index. The return value is an
 
 ## CZIGetSubBlockData[fileobj, index, options]
 
-This method allows to read the various parts of a subblock - the bitmap, its coordinate and associated XML-information. The optional `options` arguments allows to choose which information to retrieve; if `options` is not given, then all information is retrieved.
+This method allows to read the various parts of a subblock - the bitmap, its coordinate and associated XML-information. The optional `options` argument allows to choose which information to retrieve; if `options` is not given, then all information is retrieved.
 
 ![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIGetSubBlockData_1.PNG)
 
