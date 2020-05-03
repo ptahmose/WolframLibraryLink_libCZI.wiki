@@ -32,6 +32,10 @@ Retrieve the scaling - this gives the size of a pixel in X-, Y- and Z-direction 
 
 ## CZISingleChannelScaledComposite[fileobj,x,y,w,h,zoom,coord,backgroundColor]
 
+Get a tile-composite for the specified region-of-interest (given by `x`,`y`,`w`,`h`) for the specified plane (given by `coord`) with the specified zoom-factor (given by `zoom`).
+`zoom` is a number between 1 and 0, and the pixel-size of the resulting image will be `zoom` * `w` and `zoom` * `h`.
+Parts of the image not covered by a tile will have the color indicated by `backgroundColor`, which is given as a normalized RGB-value.
+
 ![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZISingleChannelScaledComposite_1.PNG)
 
 
