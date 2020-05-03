@@ -32,4 +32,7 @@ Retrieve the scaling - this gives the size of a pixel in X-, Y- and Z-direction 
 
 ## CZISingleChannelScaledComposite[fileobj,x,y,w,h,zoom,coord,backgroundColor]
 
+![CZIGetSubBlock sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZISingleChannelScaledComposite_1.PNG)
+
+
 ## CZIMultiChannelScaledComposite[fileobj,x,y,w,h,zoom,coord,displaySettings]
