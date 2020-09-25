@@ -50,3 +50,7 @@ Parts of the image not covered by a tile will have the color indicated by `backg
 ![CZIMultiChannelScaledComposite4 sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIMultiChannelScaledComposite_1_4.PNG)
 
 ![CZIMultiChannelScaledComposite5 sample](https://github.com/ptahmose/WolframLibraryLink_libCZI/blob/master/doc/content/CZIMultiChannelScaledComposite_1_5.PNG)
+
+## CZIQuerySubblocks[fileobj,querystring,maxnoofids]
+
+This function gives a list (of subblocks-ids) of all subblocks matching the condition specified by 'querystring'. The optional argument maxnoofids allows to limit the number of ids that are being returned at max.
